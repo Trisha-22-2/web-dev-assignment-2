@@ -1,0 +1,195 @@
+/* Google Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* Reset & Base Typography */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f6f9;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Header & Navigation Styles */
+header {
+    background-color: #465635;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 6px 14px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #3d5a34;
+}
+
+/* Section Layout & Box Model */
+.section-container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.section-container h2 {
+    font-size: 22px;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+}
+
+/* Visual Separator */
+.section-divider {
+    border: 0;
+    height: 1px;
+    background-color: #cccccc;
+    margin: 10px 0;
+}
+
+/* Profile Image */
+.profile-img {
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Skills Table Styles */
+.skills-table {
+    width: 65%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+.skills-table th,
+.skills-table td {
+    border: 1px solid #2e4529;
+    padding: 10px 15px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.skills-table th {
+    background-color: #506436;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.skills-table tr:nth-child(even) {
+    background-color: #eef3fc;
+}
+
+/* Project Cards */
+.project-card {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 25px 20px;
+    margin: 15px auto;
+    max-width: 65%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.project-card h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: #222222;
+}
+
+.project-card p {
+    font-size: 13px;
+    color: #666666;
+}
+
+/* Contact Form Table */
+.form-table {
+    width: 65%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+.form-table td {
+    border: 1px solid #5d9556;
+    padding: 10px 12px;
+    font-size: 14px;
+}
+
+.form-table td:first-child {
+    width: 30%;
+    text-align: center;
+    font-weight: 500;
+}
+
+.form-table input,
+.form-table textarea {
+    width: 95%;
+    padding: 6px 8px;
+    border: 1px solid #888888;
+    border-radius: 3px;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.submit-row {
+    text-align: center;
+}
+
+/* Button Styling */
+.btn-submit {
+    background-color: #638e5e;
+    color: #ffffff;
+    border: none;
+    padding: 8px 45px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-submit:hover {
+    background-color: #62aa62;
+}
+
+/* Fixed Back to Top Button */
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #80aa59;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease;
+}
+
+.back-to-top:hover {
+    background-color: #89ae6e;
+}
